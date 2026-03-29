@@ -1,0 +1,6 @@
+build/
+test_output/
+pipeline_output/
+.*
+!.gitignore
+*.bin
